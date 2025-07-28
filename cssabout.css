@@ -1,0 +1,57 @@
+html {
+  background-color: black;
+  font-size: 14px;
+  font-family: fantasy;
+}
+body {
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+  margin: 0 auto;
+}
+header {
+  display: flex;
+  box-shadow: 0 0 10px -2px purple;
+  background-color: aqua;
+  color: purple;
+  align-items: center;
+  height: 50px;
+  padding: 7px;
+  justify-content: space-around;
+}
+.current {
+  border: 3px dashed black;
+}
+a {
+  color: purple;
+  font-size: x-large;
+  margin: 10px;
+  text-decoration: none;
+}
+footer {
+  display: flex;
+  box-shadow: 0 0 10px -2px purple;
+  background-color: aqua;
+  color: purple;
+  align-items: center;
+  height: 50px;
+  padding: 7px;
+  width: 100%;
+  justify-content: space-around;
+}
+main {
+  color: purple;
+  display: flex;
+  flex-direction: column;
+}
+
+.Titles {
+  border-top: 10px dashed;
+  border-color: rgb(197, 212, 28);
+}
+img {
+  max-width: 200px;
+}
+p {
+  font-size: 25px;
+}
